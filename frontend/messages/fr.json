@@ -1,0 +1,19 @@
+
+{
+  "HomePage": {
+    "eyebrow": "La vérité se cache dans les détails",
+    "title": "Chaque affaire a son histoire.",
+    "subtitle": "Mais toutes les histoires ne disent pas la vérité.",
+    "description": "Enquêtez sur des affaires historiques, examinez les preuves, interrogez les témoins et reliez les faits. Chaque détail compte.",
+    "explore": "Explorer les enquêtes",
+    "difficultyTitle": "Niveaux de difficulté",
+    "difficultySubtitle": "Choisissez votre défi",
+    "difficultyDescription": "Enquêtez sur des affaires de ce niveau.",
+    "signIn": "Se connecter",
+    "home": "Accueil",
+    "cases": "Affaires",
+    "howToPlay": "Comment jouer",
+    "about": "À propos",
+    "footerSlogan": "LA VÉRITÉ SE CACHE DANS LES DÉTAILS."
+  }
+}

@@ -1,0 +1,19 @@
+
+{
+  "HomePage": {
+    "eyebrow": "Die Wahrheit liegt im Detail",
+    "title": "Jeder Fall erzählt eine Geschichte.",
+    "subtitle": "Doch nicht jede Geschichte sagt die Wahrheit.",
+    "description": "Untersuche historische Fälle, analysiere Beweise, befrage Zeugen und verknüpfe Fakten. Jedes Detail zählt.",
+    "explore": "Ermittlungen entdecken",
+    "difficultyTitle": "Schwierigkeitsgrade",
+    "difficultySubtitle": "Wähle deine Herausforderung",
+    "difficultyDescription": "Untersuche Fälle auf diesem Schwierigkeitsgrad.",
+    "signIn": "Anmelden",
+    "home": "Startseite",
+    "cases": "Fälle",
+    "howToPlay": "Spielanleitung",
+    "about": "Über uns",
+    "footerSlogan": "DIE WAHRHEIT LIEGT IM DETAIL."
+  }
+}

@@ -1,0 +1,19 @@
+
+{
+  "HomePage": {
+    "eyebrow": "La verdad está oculta en los detalles",
+    "title": "Cada caso tiene una historia.",
+    "subtitle": "Pero no todas las historias dicen la verdad.",
+    "description": "Investiga casos históricos, examina pruebas, interroga a testigos y conecta los hechos. Cada detalle importa.",
+    "explore": "Explorar investigaciones",
+    "difficultyTitle": "Niveles de dificultad",
+    "difficultySubtitle": "Elige tu desafío",
+    "difficultyDescription": "Investiga casos de este nivel.",
+    "signIn": "Iniciar sesión",
+    "home": "Inicio",
+    "cases": "Casos",
+    "howToPlay": "Cómo jugar",
+    "about": "Acerca del proyecto",
+    "footerSlogan": "LA VERDAD ESTÁ EN LOS DETALLES."
+  }
+}
